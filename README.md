@@ -59,3 +59,5 @@ Support data-driven policing and public safety strategies.
 
 
 ## 📊 Dashboard Preview
+
+<img width="1183" height="665" alt="Image" src="https://github.com/user-attachments/assets/671ee20a-05e0-4e93-8082-0546b2d24433" />
